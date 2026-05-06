@@ -1,0 +1,38 @@
+# Generated local mirror of .agents/skills/ for Claude Code discovery.
+.claude/skills/
+
+# Outputs are reproducible from versioned inputs.
+outputs/
+
+# Build artifacts (skill tarballs + manifest staged for R2 upload).
+dist/
+
+# Local installer smoke-test output.
+sasp-install-test/
+
+# Cloudflare Worker deployment files and local Wrangler state are not needed
+# for installing the Codex skill from GitHub.
+cloudflare/
+.wrangler/
+scripts/package-skill.sh
+
+# Secrets and credentials.
+.env
+.env.*
+!.env.example
+secrets/
+
+# Keep source/reference PDFs and Office files versionable; do not blanket-ignore
+# *.pdf, *.docx, *.xlsx, or *.pptx — projects/*/references/ may need them.
+
+# OS / editor noise.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local-only overrides.
+AGENTS.override.md
+CLAUDE.override.md
+.opencode/
+.antigravity/
