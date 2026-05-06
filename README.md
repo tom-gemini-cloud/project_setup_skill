@@ -4,7 +4,7 @@ A portable project structure for AI coding agents. Works with Claude Code, OpenA
 
 ## Running the skill
 
-Invoke the `project-scaffold` skill in your AI tool to scaffold a new project. It will create `AGENTS.md`, `CLAUDE.md`, `.agents/skills/`, the mirror script, optional context folders, and a `.gitignore`.
+Invoke the `project-scaffold` skill in your AI tool to scaffold a new project. It will create `AGENTS.md`, `CLAUDE.md`, `.agents/skills/`, the mirror script, optional context folders, and a `.gitignore`. The scaffold leaves `.agents/skills/` empty unless you explicitly ask for a project-specific skill or existing skills are being preserved.
 
 ## Install globally in Codex
 

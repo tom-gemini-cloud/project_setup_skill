@@ -28,9 +28,7 @@ Read these at the start of every session:
 
 ## Skills
 
-Skills live in `.agents/skills/`. Load the relevant `SKILL.md` when the task matches:
-
-- `.agents/skills/[skill-name]/SKILL.md` - [one-line description]
+Project-specific skills live in `.agents/skills/`. There are no project-specific skills defined yet.
 
 If `.claude/skills/` exists, treat it as a generated mirror of `.agents/skills/`.
 Refresh it with `./scripts/mirror-skills.sh` (or `.ps1` on Windows).
@@ -167,6 +165,8 @@ Write-Host "mirrored .agents/skills/ -> .claude/skills/"
 ```
 
 ## SKILL.md Starter
+
+Use this starter only when the user explicitly asks to create a project-specific skill. Do not create a skill from a repo name, project topic, folder name, README description, or inferred purpose.
 
 ```markdown
 ---
